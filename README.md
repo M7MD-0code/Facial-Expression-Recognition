@@ -1,3 +1,5 @@
+## Mohamed Ahmed Mohamed Ahmed
+
 # Facial Expression Recognition
 
 A CNN that detects faces and classifies five expressions: **angry, happy, neutral, sad and surprise**. It comes with a Streamlit app for image uploads and camera photos.
@@ -33,3 +35,8 @@ Test set of 6,043 images: **75% accuracy**, **0.74 macro F1**.
 - Face detection works best on well-lit, front-facing faces.
 - Every detected face is assigned one of the five classes.
 - Predictions describe visible expressions and are not definitive evidence of a person's actual emotional state.
+- 
+## Run Locally
+- pip install -r requirements.txt
+- Run the application:
+- streamlit run app.py
